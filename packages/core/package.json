@@ -1,0 +1,17 @@
+{
+  "name": "@xdk/core",
+  "version": "0.1.0",
+  "description": "Foundation contracts, error abstractions, and shared types for the XDK ecosystem.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "typescript": "6.0.3"
+  }
+}

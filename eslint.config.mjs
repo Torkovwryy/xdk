@@ -9,7 +9,7 @@ export default tseslint.config(
   {
     languageOptions: {
       parserOptions: {
-        project: './tsconfig.base.json',
+        project: './tsconfig.eslint.json',
         tsconfigRootDir: import.meta.dirname,
       },
     },
@@ -24,6 +24,6 @@ export default tseslint.config(
     },
   },
   {
-    ignores: ['**/node_modules/**', '**/dist/**', '**/build/**', 'eslint.config.mjs'],
+    ignores: ['**/node_modules/**', '**/dist/**', '**/build/**', 'eslint.config.mjs', '**/*coverage/**'],
   },
 );
