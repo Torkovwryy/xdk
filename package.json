@@ -1,0 +1,10 @@
+{
+  "name": "xdk",
+  "packageManager": "yarn@4.16.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
