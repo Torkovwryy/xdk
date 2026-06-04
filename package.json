@@ -15,7 +15,9 @@
     "format:check": "prettier --check \"**/*.{ts,js,json,md}\"",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "build": "yarn workspaces foreach -A -p -t run build",
+    "build:watch": "yarn workspaces foreach -A -p -t run build:watch"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.0.2",
