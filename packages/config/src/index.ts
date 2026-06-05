@@ -1,2 +1,2 @@
-export * from './ConfigError.js';
-export * from './ConfigService.js';
+export * from './errors/ConfigError.js';
+export * from './services/ConfigService.js';

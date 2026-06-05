@@ -1,1 +1,1 @@
-export * from './Logger.js';
+export * from './core/Logger.js';
