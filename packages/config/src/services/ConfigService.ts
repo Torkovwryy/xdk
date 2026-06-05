@@ -1,4 +1,4 @@
-import { ConfigError } from './ConfigError.js';
+import { ConfigError } from '../errors/ConfigError.js';
 
 type ConfigValue<T extends ConfigType> = T extends 'string'
   ? string
