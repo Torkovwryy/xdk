@@ -1,0 +1,30 @@
+{
+  "name": "@xdk/config",
+  "version": "0.1.0",
+  "description": "Agnostic and highly typed environment configuration parser for the XDK.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "modules": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "typescript": "*"
+  },
+  "dependencies": {
+    "@xdk/core": "workspace:^"
+  }
+}

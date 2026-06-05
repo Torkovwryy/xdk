@@ -13,7 +13,6 @@ export type PlatformErrorCode =
  * Metadata contract for structuring internal system diagnostics.
  */
 export type ErrorMetadata = Record<string, unknown>;
-
 /**
  * Base abstract error for all modules within the library ecosystem.
  * Enforces cross-runtime stack trace captures and explicit error codes.
