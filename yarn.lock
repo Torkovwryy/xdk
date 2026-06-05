@@ -1085,6 +1085,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@xdk/config@workspace:packages/config":
+  version: 0.0.0-use.local
+  resolution: "@xdk/config@workspace:packages/config"
+  dependencies:
+    "@xdk/core": "workspace:^"
+  peerDependencies:
+    typescript: "*"
+  languageName: unknown
+  linkType: soft
+
 "@xdk/core@workspace:^, @xdk/core@workspace:packages/core":
   version: 0.0.0-use.local
   resolution: "@xdk/core@workspace:packages/core"
