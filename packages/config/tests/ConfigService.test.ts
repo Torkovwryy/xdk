@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { ConfigService } from '../src/ConfigService.js';
-import { ConfigError } from '../src/ConfigError.js';
+import { ConfigService } from '../src/services/ConfigService.js';
+import { ConfigError } from '../src/errors/ConfigError.js';
 
 const schema = {
   PORT: { type: 'number', required: true } as const,

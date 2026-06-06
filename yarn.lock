@@ -1103,6 +1103,16 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@xdk/di@workspace:packages/di":
+  version: 0.0.0-use.local
+  resolution: "@xdk/di@workspace:packages/di"
+  dependencies:
+    "@xdk/core": "workspace:^"
+  peerDependencies:
+    typescript: "*"
+  languageName: unknown
+  linkType: soft
+
 "@xdk/logger@workspace:packages/logger":
   version: 0.0.0-use.local
   resolution: "@xdk/logger@workspace:packages/logger"
