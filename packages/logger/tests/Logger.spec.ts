@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
-import { Logger } from '../src/Logger.js';
+import { Logger } from '../src/core/Logger.js';
 import { AbstractPlatformError } from '@xdk/core';
 
 class DummyError extends AbstractPlatformError {
