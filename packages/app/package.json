@@ -1,0 +1,33 @@
+{
+  "name": "@xdk/app",
+  "version": "0.1.0",
+  "description": "Application facade and lifecycle orchestrator for the XDK ecosystem.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@xdk/config": "workspace:*",
+    "@xdk/core": "workspace:*",
+    "@xdk/di": "workspace:*",
+    "@xdk/logger": "workspace:*"
+  },
+  "peerDependencies": {
+    "typescript": ">=5.0.0"
+  }
+}

@@ -1085,7 +1085,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@xdk/config@workspace:packages/config":
+"@xdk/app@workspace:packages/app":
+  version: 0.0.0-use.local
+  resolution: "@xdk/app@workspace:packages/app"
+  dependencies:
+    "@xdk/config": "workspace:*"
+    "@xdk/core": "workspace:*"
+    "@xdk/di": "workspace:*"
+    "@xdk/logger": "workspace:*"
+  peerDependencies:
+    typescript: ">=5.0.0"
+  languageName: unknown
+  linkType: soft
+
+"@xdk/config@workspace:*, @xdk/config@workspace:packages/config":
   version: 0.0.0-use.local
   resolution: "@xdk/config@workspace:packages/config"
   dependencies:
@@ -1095,7 +1108,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@xdk/core@workspace:^, @xdk/core@workspace:packages/core":
+"@xdk/core@workspace:*, @xdk/core@workspace:^, @xdk/core@workspace:packages/core":
   version: 0.0.0-use.local
   resolution: "@xdk/core@workspace:packages/core"
   peerDependencies:
@@ -1103,7 +1116,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@xdk/di@workspace:packages/di":
+"@xdk/di@workspace:*, @xdk/di@workspace:packages/di":
   version: 0.0.0-use.local
   resolution: "@xdk/di@workspace:packages/di"
   dependencies:
@@ -1113,7 +1126,7 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@xdk/logger@workspace:packages/logger":
+"@xdk/logger@workspace:*, @xdk/logger@workspace:packages/logger":
   version: 0.0.0-use.local
   resolution: "@xdk/logger@workspace:packages/logger"
   dependencies:
